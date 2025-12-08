@@ -5,5 +5,5 @@ MI pagina de pruebas
 
 <!--RECENT_ACTIVITY:start-->
 
-<!--RECENT_ACTIVITY:last_update-->![Uploading image.png_]()
+<!--RECENT_ACTIVITY:last_update-->
 
